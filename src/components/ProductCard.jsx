@@ -1,7 +1,7 @@
 import React from 'react'
 import "./ProductCard.css"
 const ProductCard = ({ title, desc, id, imgs }) => {
-    title = "Tayyaba"
+    title = "Sadia"
 
     return (
         <div className='card' >
