@@ -1,0 +1,13 @@
+.main{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.card{
+    background-color: beige;
+    width: 25%;
+    padding: 30px;
+    border: 1px solid black;
+}
